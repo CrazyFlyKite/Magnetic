@@ -1,0 +1,16 @@
+﻿<Properties StartupConfiguration="{D7611CF7-EFC5-307E-8447-F80F9CC324A5}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Scripts/PlayerController.cs">
+    <Files>
+      <File FileName="Assets/Scripts/CellSpawner.cs" Line="4" Column="27" />
+      <File FileName="Assets/Scripts/MagnetSpawn.cs" Line="3" Column="27" />
+      <File FileName="Assets/Scripts/PlayerController.cs" Line="28" Column="38" />
+    </Files>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="bcd207d5-1dd0-4bec-aeec-f81dc7e1049b" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>
